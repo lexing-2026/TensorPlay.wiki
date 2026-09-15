@@ -8,7 +8,7 @@
 
   A learner-friendly, DIY-ready deep learning framework.
 
-  [Documentation](https://tensorplay.cn) · [Source](https://github.com/lexing-2026/TensorPlay) · [Issues](https://github.com/lexing-2026/TensorPlay/issues) · [Discussions](https://github.com/lexing-2026/TensorPlay/discussions) · [Releases](https://github.com/lexing-2026/TensorPlay/releases) · [Contributing](https://github.com/lexing-2026/TensorPlay/blob/main/CONTRIBUTING.md)
+  [Documentation](https://tensorplay.cn) · [Getting Started](/lexing-2026/TensorPlay/wiki/Getting-Started) · [Issues](https://github.com/lexing-2026/TensorPlay/issues) · [Discussions](https://github.com/lexing-2026/TensorPlay/discussions) · [Discord](https://discord.gg/u6T5e2kGJm) · [Releases](https://github.com/lexing-2026/TensorPlay/releases)
 
-  © 2026 TensorPlay contributors
+  © 2026 TensorPlay contributors · Licensed under [Apache 2.0](https://github.com/lexing-2026/TensorPlay/blob/main/LICENSE)
 </div>
