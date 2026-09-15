@@ -20,9 +20,9 @@
 
 ---
 
-**Architecture**
+**[Architecture](/lexing-2026/TensorPlay/wiki#architecture)**
 
-- [tensorplay](/lexing-2026/TensorPlay/wiki#tensorplay)
-- [p10](/lexing-2026/TensorPlay/wiki#p10)
-- [tpx](/lexing-2026/TensorPlay/wiki#tpx)
-- [stax](/lexing-2026/TensorPlay/wiki#stax)
+- `tensorplay` — Python API
+- `p10` — C++ core
+- `tpx` — autograd
+- `stax` — JIT compiler
